@@ -3,7 +3,9 @@ Projeto dedicado ao compartilhamento de conhecimento.
 # INDICE #
 
 ## Git ##
->[Download de Projetos](https://bitbucket.org/codesollutions/biblioteca/wiki/Git/Download%20-%20Projeto)
+>[Como Funciona](https://github.com/lpgoncalves/Base-de-Conhecimento/wiki/Home)
+>
+>[Criando Repositório](https://bitbucket.org/codesollutions/biblioteca/wiki/Git/Download%20-%20Projeto)
 >
 >[Branch](https://bitbucket.org/codesollutions/biblioteca/wiki/Git/Branch)
 >
