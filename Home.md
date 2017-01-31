@@ -27,23 +27,7 @@ Projeto dedicado ao compartilhamento de conhecimento.
 >
 >[Pull Force ou Hard Reset](https://bitbucket.org/codesollutions/biblioteca/wiki/Git/Hard%20Reset)
 
-## Frameworks ##
->[WordPress](https://bitbucket.org/codesollutions/biblioteca/wiki/WordPress/Index)
+## Entity Framework ##
+>>[O que é e como funciona](https://github.com/lpgoncalves/Base-de-Conhecimento/wiki/Home)
 >
->Entity Framework
->
-## IDEs & Recursos ##
->[Sublime Text 3](https://bitbucket.org/codesollutions/biblioteca/wiki/IDEs%20&%20Recursos/Sublime%20Text%203)
->
->Visual Studio Code
->
->NetBeans
->
->[Local Server](https://bitbucket.org/codesollutions/biblioteca/wiki/IDEs%20&%20Recursos/Local%20Server)
 
-## Programando ##
->[PHP](https://bitbucket.org/codesollutions/biblioteca/wiki/PHP/Index)
->
->C#
-
-## Cursos Grátis ##
