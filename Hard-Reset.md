@@ -1,0 +1,88 @@
+**PULL FORCE ou HARD RESET**:
+
+Se ao invés disso você deseja remover todas as alterações e commits locais, recupere o histórico mais recente do servidor e aponte para seu branch master local desta forma:
+
+- Abra o Cmder.
+
+- Vá até seu repositório local.
+
+- Checkout:
+```sh
+git fetch origin
+```
+
+```sh
+git reset --hard origin/master
+```
+
+
+[<< Voltar ao índice](https://bitbucket.org/codesollutions/biblioteca/wiki/#)
+
+
+
+**REVISAR**
+
+**Important:** If you have any local changes, they will be lost. With or without --hard option, any local commits that haven't been pushed will be lost.[*]
+If you have any files that are not tracked by Git (e.g. uploaded user content), these files will not be affected.
+
+I think this is the right way:
+
+
+```
+#!c#
+
+git fetch --all
+```
+
+
+```
+#!c#
+
+git reset --hard origin/master
+```
+
+OR If you are on some other branch
+
+
+```
+#!c#
+
+git reset --hard origin/your_branch
+```
+
+**Explanation:**
+git fetch downloads the latest from remote without trying to merge or rebase anything.
+
+Then the git reset resets the master branch to what you just fetched. The --hard option changes all the files in your working tree to match the files in origin/master
+
+[*]: It's worth noting that it is possible to maintain current local commits by creating a branch from master before resetting:
+
+
+```
+#!c#
+
+git checkout master
+```
+
+
+```
+#!c#
+
+git branch new-branch-to-save-current-commits
+```
+
+
+```
+#!c#
+
+git fetch --all
+```
+
+
+```
+#!c#
+
+git reset --hard origin/master
+```
+
+After this, all of the old commits will be kept in new-branch-to-save-current-commits. Uncommitted changes however (even staged), will be lost. Make sure to stash and commit anything you need.
