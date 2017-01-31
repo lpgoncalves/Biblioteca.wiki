@@ -3,7 +3,7 @@ Projeto dedicado ao compartilhamento de conhecimento.
 # INDICE #
 
 ## Git ##
->[Como Funciona](https://github.com/lpgoncalves/Base-de-Conhecimento/wiki/Home)
+>[O que é e como funciona](https://github.com/lpgoncalves/Base-de-Conhecimento/wiki/Home)
 >
 >[Criando Repositório](https://bitbucket.org/codesollutions/biblioteca/wiki/Git/Download%20-%20Projeto)
 >
