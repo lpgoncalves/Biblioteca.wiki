@@ -5,7 +5,7 @@ Projeto dedicado ao compartilhamento de conhecimento.
 ## Git ##
 >[O que é e como funciona](https://github.com/lpgoncalves/Base-de-Conhecimento/wiki/Home)
 >
->[Criando Repositório](https://bitbucket.org/codesollutions/biblioteca/wiki/Git/Download%20-%20Projeto)
+>[Criando Repositório](https://github.com/lpgoncalves/Biblioteca/wiki/Criando-Reposit%C3%B3rio)
 >
 >[Branch](https://bitbucket.org/codesollutions/biblioteca/wiki/Git/Branch)
 >
